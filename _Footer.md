@@ -1,1 +1,1 @@
-made with AI the prompt is secret :)
+made with AI for the prompt is my secret :)
